@@ -1,0 +1,6 @@
+@"
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+data/orders_history.jsonl
+"@ | Set-Content .gitignore
